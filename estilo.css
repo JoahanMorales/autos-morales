@@ -149,6 +149,12 @@ a
     color: #2c5d7c;
 }
 
+/* orden LVHA: link, visited, hover, active */
+a:visited
+{
+    color: #7a5a8c;
+}
+
 a:hover
 {
     color: green;
@@ -158,11 +164,6 @@ a:hover
 a:focus
 {
     background-color: #FFCC66;
-}
-
-a:visited
-{
-    color: #7a5a8c;
 }
 
 mark
