@@ -78,6 +78,7 @@ public class AutosServlet extends HttpServlet {
                 json.append("}");
             }
         } catch (SQLException e) {
+            System.out.println("Error al leer los autos: " + e.getMessage());
             // Error 503: la pagina lo detecta y usa los datos de respaldo
             response.setStatus(503);
             response.getWriter().print("{\"error\":\"No hay conexion con la base de datos\"}");

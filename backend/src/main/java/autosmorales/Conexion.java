@@ -33,6 +33,12 @@ public class Conexion {
         }
 
         String url = "jdbc:postgresql://" + uri.getHost() + ":" + puerto + uri.getPath();
+
+        // La direccion externa de Render (con puntos, ej. dpg-xxx.oregon-postgres.render.com) pide SSL.
+        // La interna (ej. dpg-xxx-a) no.
+        if (uri.getHost().contains(".")) {
+            url = url + "?sslmode=require";
+        }
         return DriverManager.getConnection(url, usuarioYContra[0], usuarioYContra[1]);
     }
 }

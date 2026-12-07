@@ -1,4 +1,6 @@
-# programacion-web · Autos Morales
+# Autos Morales
+
+Página en línea: https://autos-morales.onrender.com
 
 Página web de un lote de autos seminuevos (Programación Web, UPIICSA).
 
@@ -15,7 +17,7 @@ Página web de un lote de autos seminuevos (Programación Web, UPIICSA).
 
 - Sin servidor: abrir `index.html` o publicar la carpeta en GitHub Pages. `autos.html` avisa que usa los datos de respaldo.
 - Con servidor: en Render, New → Blueprint → este repositorio. Crea la base y el servicio; el servlet crea la tabla y mete los autos la primera vez.
-  Después cambia `URL_API` en `autos.js` por la dirección que te dé Render.
+  El servidor está en https://autos-morales.onrender.com y el catálogo en https://autos-morales.onrender.com/api/autos
 
 ## Compilar el backend en la compu
 
