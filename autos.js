@@ -6,11 +6,10 @@
       (datos-respaldo.js) y avisa en la pagina.
    3. Dibuja cada auto como un <article> dentro de <div id="lista-autos">. */
 
-// Cambia esta direccion por la de tu servicio en Render
 var URL_API = "https://autos-morales.onrender.com/api/autos";
 
 
-// Arma el HTML de un auto, igual que los <article> que antes estaban escritos a mano
+// Arma el HTML de un auto
 function htmlDeUnAuto(auto) {
     var nombreCompleto = auto.nombre + " " + auto.anio;
     var nombreParaBoton = nombreCompleto.replace(/'/g, "\\'");

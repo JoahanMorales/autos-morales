@@ -1,7 +1,6 @@
 -- Base de datos de Autos Morales (PostgreSQL)
 -- Autor: Joahan Morales
 -- Basada en el esquema de productos de FloreriaBD, pero para autos.
--- El servlet corre lo mismo al arrancar, asi que no es obligatorio correr este archivo a mano.
 
 CREATE TABLE IF NOT EXISTS autos (
     id_auto         SERIAL PRIMARY KEY,
