@@ -85,98 +85,11 @@
             <h2>Todos los autos</h2>
             <p>Da clic en <strong>Agregar al carrito</strong> y desde tu carrito nos mandas un WhatsApp para apartarlo.</p>
 
-            <span class="ancla" id="sedan"></span>
-            <h4 class="grupo">Sedán y hatchback</h4>
+            <!-- Aviso: dice si los autos vienen de la base de datos o del respaldo -->
+            <p id="aviso-datos">Cargando autos...</p>
 
-            <article id="versa">
-                <p class="rx">&lt;article&gt;&lt;/article&gt;</p>
-                <img src="img/versa.jpg" alt="Nissan Versa Advance 2020" class="imagenflotante" width="180" height="120" />
-                <h3>Nissan Versa Advance 2020 <span class="etiqueta">Sedán</span></h3>
-                <ul>
-                    <li>58,000 km, automático</li>
-                    <li>Un solo dueño</li>
-                    <li>Cámara de reversa</li>
-                </ul>
-                <p class="precio">$198,500</p>
-                <p><button class="boton" onclick="agregarAlCarrito('Nissan Versa Advance 2020', 198500)">Agregar al carrito</button></p>
-                <p class="debajo"></p>
-            </article>
-
-            <article id="rio">
-                <p class="rx">&lt;article&gt;&lt;/article&gt;</p>
-                <img src="img/rio.jpg" alt="Kia Rio Hatchback 2020" class="imagenflotante" width="180" height="120" />
-                <h3>Kia Rio Hatchback 2020 <span class="etiqueta">Hatchback</span></h3>
-                <ul>
-                    <li>35,000 km, automático</li>
-                    <li>17 km por litro aprox.</li>
-                    <li><mark>En oferta</mark> hasta el 31 de octubre</li>
-                </ul>
-                <p class="precio"><span class="tachado">$189,900</span> $174,900</p>
-                <p><button class="boton" onclick="agregarAlCarrito('Kia Rio Hatchback 2020', 174900)">Agregar al carrito</button></p>
-                <p class="debajo"></p>
-            </article>
-
-            <span class="ancla" id="suv"></span>
-            <h4 class="grupo">SUV</h4>
-
-            <article id="crv">
-                <p class="rx">&lt;article&gt;&lt;/article&gt;</p>
-                <img src="img/crv.jpg" alt="Honda CR-V Turbo Plus 2018" class="imagenflotante" width="180" height="120" />
-                <h3>Honda CR-V Turbo Plus 2018 <span class="etiqueta">SUV</span></h3>
-                <ul>
-                    <li>72,000 km, motor 1.5 turbo</li>
-                    <li>Quemacocos y asientos de piel</li>
-                    <li>Servicios de agencia</li>
-                </ul>
-                <p class="precio">$349,000</p>
-                <p><button class="boton" onclick="agregarAlCarrito('Honda CR-V Turbo Plus 2018', 349000)">Agregar al carrito</button></p>
-                <p class="debajo"></p>
-            </article>
-
-            <article id="tiguan">
-                <p class="rx">&lt;article&gt;&lt;/article&gt;</p>
-                <img src="img/tiguan.jpg" alt="Volkswagen Tiguan Comfortline 2019" class="imagenflotante" width="180" height="120" />
-                <h3>Volkswagen Tiguan Comfortline 2019 <span class="etiqueta">SUV</span></h3>
-                <ul>
-                    <li>66,000 km, automático</li>
-                    <li>Tercera fila de asientos</li>
-                    <li>Llantas nuevas</li>
-                </ul>
-                <p class="precio">$365,000</p>
-                <p><button class="boton" onclick="agregarAlCarrito('Volkswagen Tiguan Comfortline 2019', 365000)">Agregar al carrito</button></p>
-                <p class="debajo"></p>
-            </article>
-
-            <span class="ancla" id="pickup"></span>
-            <h4 class="grupo">Pickup</h4>
-
-            <article id="hilux">
-                <p class="rx">&lt;article&gt;&lt;/article&gt;</p>
-                <img src="img/hilux.jpg" alt="Toyota Hilux 2021" class="imagenflotante" width="180" height="120" />
-                <h3>Toyota Hilux 2021 <span class="etiqueta">Pickup</span></h3>
-                <ul>
-                    <li>41,000 km, estándar</li>
-                    <li>Caja con protector</li>
-                    <li>Enganche para remolque</li>
-                </ul>
-                <p class="precio">$415,000</p>
-                <p><button class="boton" onclick="agregarAlCarrito('Toyota Hilux 2021', 415000)">Agregar al carrito</button></p>
-                <p class="debajo"></p>
-            </article>
-
-            <h4 class="grupo">Vendidos recientemente</h4>
-
-            <article class="vendido">
-                <p class="rx">&lt;article&gt;&lt;/article&gt;</p>
-                <img src="img/jetta.jpg" alt="Volkswagen Jetta 2017" class="imagenflotante" width="180" height="120" />
-                <h3>Volkswagen Jetta 2017 <span class="etiqueta">Vendido</span></h3>
-                <ul>
-                    <li>Se vendió la semana pasada</li>
-                    <li>Pregunta por el siguiente que llegue</li>
-                </ul>
-                <p class="precio">$215,000</p>
-                <p class="debajo"></p>
-            </article>
+            <!-- autos.js pone aqui un <article> por cada auto que regresa el servidor -->
+            <div id="lista-autos"></div>
 
             <p class="rx">&lt;/section&gt;</p>
         </section><!--
@@ -258,6 +171,8 @@
     <!-- JavaScript -->
     <script src="carrito.js"></script>
     <script src="rayosx.js"></script>
+    <script src="datos-respaldo.js"></script>
+    <script src="autos.js"></script>
 
 </body>
 </html>

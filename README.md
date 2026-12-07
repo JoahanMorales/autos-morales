@@ -1,17 +1,25 @@
-# programacion-web
+# programacion-web · Autos Morales
 
-## Primer parcial - Autos Morales
+Página web de un lote de autos seminuevos (Programación Web, UPIICSA).
 
-Página web de un lote de autos seminuevos hecha solo con HTML5 y CSS3.
+- `index.html`, `autos.html`, `carrito.html`, `contacto.html` - las páginas
+- `estilo.css`, `secciones.css`, `rayosx.css` - estilos (rayos X muestra las etiquetas de cada sección)
+- `carrito.js` - carrito guardado en el navegador (localStorage); se aparta por WhatsApp
+- `autos.js` - pide los autos al servidor con fetch (AJAX)
+- `datos-respaldo.js` - los mismos autos, por si el servidor está apagado
+- `bd/autos_morales.sql` - base de datos PostgreSQL (tabla `autos`)
+- `backend/` - servlet en Java (`/api/autos`) que lee la base y regresa JSON
+- `Dockerfile` y `render.yaml` - para subir el backend y la base a Render
 
-- `index.html` - inicio
-- `autos.html` - catálogo
-- `contacto.html` - contacto
-- `estilo.css` - hoja de estilos
-- `img/` - imágenes
-- `video/` - video del recorrido y su portada
-- `catalogo.zip` - catálogo descargable
+## Cómo verla
 
-### Cómo verla
+- Sin servidor: abrir `index.html` o publicar la carpeta en GitHub Pages. `autos.html` avisa que usa los datos de respaldo.
+- Con servidor: en Render, New → Blueprint → este repositorio. Crea la base y el servicio; el servlet crea la tabla y mete los autos la primera vez.
+  Después cambia `URL_API` en `autos.js` por la dirección que te dé Render.
 
-No necesita servidor: basta con abrir `index.html` en el navegador.
+## Compilar el backend en la compu
+
+```
+cd backend
+mvn package
+```

@@ -870,3 +870,18 @@ footer iframe
     font-size: 0.75em;
     color: gray;
 }
+
+/* Aviso de autos.html: de donde vienen los datos (servidor o respaldo) */
+#aviso-datos
+{
+    font-size: 0.9em;
+    color: #555555;
+}
+
+/* Cuando el servidor esta apagado el aviso se pone amarillo */
+.aviso
+{
+    background-color: #fff3cd;
+    border: 1px solid #e0b84c;
+    padding: 8px;
+}

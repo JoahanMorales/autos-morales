@@ -1,0 +1,19 @@
+# Configuracion para Render (Blueprint)
+# Crea la base de datos PostgreSQL y el servicio web con Docker.
+databases:
+  - name: autos-morales-bd
+    plan: free
+    databaseName: autos_morales
+    user: autos_morales
+
+services:
+  - type: web
+    name: autos-morales
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: autos-morales-bd
+          property: connectionString
