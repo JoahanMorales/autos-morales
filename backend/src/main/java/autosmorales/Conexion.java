@@ -17,6 +17,13 @@ import java.sql.SQLException;
 public class Conexion {
 
     public static Connection obtener() throws SQLException {
+        // Tomcat no registra solo el driver que viene dentro del .war, hay que cargarlo a mano
+        try {
+            Class.forName("org.postgresql.Driver");
+        } catch (ClassNotFoundException e) {
+            throw new SQLException("No se encontro el driver de PostgreSQL");
+        }
+
         String direccion = System.getenv("DATABASE_URL");
 
         if (direccion == null || direccion.isEmpty()) {
