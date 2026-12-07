@@ -1,125 +1,263 @@
 <!DOCTYPE html>
 <!-- Autor: Joahan Morales -->
-<html lang="es">
+<!-- Segunda entrega - Version 2: pagina con secciones (rayos X) -->
+<html>
 <head>
     <meta charset="utf-8" />
-    <meta name="description" content="Catálogo de autos seminuevos revisados de Autos Morales en Iztacalco." />
+    <meta name="Description" content="Catalogo de Autos Morales, version con secciones" />
     <link rel="stylesheet" href="estilo.css" />
-    <link rel="icon" href="img/logo.png" />
-    <title>Catálogo | Autos Morales</title>
+    <link rel="stylesheet" href="secciones.css" />
+    <!-- Estilos de rayos X: solo se ven cuando el boton pone la clase "rayos" -->
+    <link rel="stylesheet" href="rayosx.css" />
+    <title>Catálogo | Versión con secciones</title>
 </head>
 <body>
 
-    <div id="encabezado">
-        <img src="img/logo.png" alt="Logo de Autos Morales" id="logo" width="110" height="110" />
-        <h1>Catálogo</h1>
-        <p>Precios actualizados cada semana</p>
-    </div>
+    <!-- Cabecera: logotipo, nombre de la empresa y menu (siempre visible) -->
+    <header>
+        <div class="marca">
+            <span class="rx">&lt;header&gt;&lt;/header&gt;</span>
+            <a href="index.html">
+                <img src="img/logo.png" alt="Logo de Autos Morales" id="logo" width="55" height="55" />
+                <h1>Autos Morales</h1>
+            </a>
+            <p class="lema">Seminuevos revisados desde 2009</p>
+        </div>
 
-    <div class="menu">
-        <a href="index.html">Inicio</a>
-        <a href="autos.html">Catálogo</a>
-        <a href="contacto.html">Contacto</a>
+        <nav>
+            <span class="rx">&lt;nav&gt;&lt;/nav&gt;</span>
+            <ul>
+                <li><a href="index.html#mas-vendidos">M&aacute;s vendidos</a></li>
+                <li><a href="index.html#ofertas">Ofertas</a></li>
+                <li><a href="autos.html" class="actual">Todos los autos</a></li>
+                <li><a href="index.html#nosotros">Nosotros</a></li>
+                <li><a href="contacto.html">Cont&aacute;ctanos</a></li>
+                <li><a href="#ubicacion">Ubicaci&oacute;n</a></li>
+                <li><a href="carrito.html" class="carrito">Carrito (<span id="contador">0</span>)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Portada con foto real del lote -->
+    <div class="portada">
+        <div class="portada-texto">
+            <h2>Todos los autos</h2>
+            <p>Precios actualizados cada semana</p>
+        </div>
     </div>
 
     <div class="contenido">
 
-        <h2>Autos disponibles</h2>
-        <p>
-            Todos los precios están en pesos mexicanos. Si ves uno que te interesa,
-            <a href="contacto.html">escríbenos</a> y te apartamos la unidad 24 horas.
-        </p>
+        <!-- Tres columnas: aside izquierdo, section y aside derecho.
+             Los comentarios entre ellas quitan el espacio en blanco -->
+        <aside>
+            <p class="rx">&lt;aside&gt;</p>
 
-        <!-- Auto 1 -->
-        <div class="auto">
-            <img src="img/versa.png" alt="Nissan Versa 2019" class="imagenflotante" width="240" height="160" />
-            <h3>Nissan Versa Advance 2019 <span class="etiqueta">Sedán</span></h3>
-            <p>
-                58,000 km, transmisión automática, 1<sup>er</sup> dueño.
-                Aire acondicionado, pantalla con Bluetooth y cámara de reversa.
-            </p>
-            <p class="precio">$198,500</p>
-            <p class="debajo"></p>
-        </div>
+            <div class="caja">
+                <h3>Busca por tipo</h3>
+                <ul class="lista-tipos">
+                    <li><a href="autos.html#sedan">Sedán y hatchback <span class="cantidad">2</span></a></li>
+                    <li><a href="autos.html#suv">SUV <span class="cantidad">2</span></a></li>
+                    <li><a href="autos.html#pickup">Pickup <span class="cantidad">1</span></a></li>
+                    <li><a href="autos.html">Ver todos <span class="cantidad">5</span></a></li>
+                </ul>
+            </div>
 
-        <!-- Auto 2 -->
-        <div class="auto">
-            <img src="img/crv.png" alt="Honda CR-V 2018" class="imagenflotante" width="240" height="160" />
-            <h3>Honda CR-V Turbo Plus 2018 <span class="etiqueta">SUV</span></h3>
-            <p>
-                72,000 km, motor 1.5 turbo, quemacocos y asientos de piel.
-                Servicios de agencia completos.
-            </p>
-            <p class="precio">$349,000</p>
-            <p class="debajo"></p>
-        </div>
+            <div class="caja">
+                <h3>Horario</h3>
+                <p>Lunes a viernes<br /><strong>9:00 a 19:00</strong></p>
+                <p>Sábado<br /><strong>9:00 a 15:00</strong></p>
+                <p>Domingo cerrado</p>
+                <p><a href="#ubicacion">¿Cómo llegar?</a></p>
+            </div>
 
-        <!-- Auto 3 -->
-        <div class="auto">
-            <img src="img/hilux.png" alt="Toyota Hilux 2021" class="imagenflotante" width="240" height="160" />
-            <h3>Toyota Hilux 2021 <span class="etiqueta">Pickup</span></h3>
-            <p>
-                41,000 km, estándar, ideal para trabajo. Caja con protector y
-                enganche para remolque. Emisiones bajas de CO<sub>2</sub> para su tipo.
-            </p>
-            <p class="precio">$415,000</p>
-            <p class="debajo"></p>
-        </div>
+            <div class="caja">
+                <h3>Tu carrito</h3>
+                <p>Llevas <strong><span id="contador-aside">0</span></strong> auto(s) apartados.</p>
+                <p><a href="carrito.html">Ver mi carrito</a></p>
+            </div>
 
-        <!-- Auto 4 -->
-        <div class="auto">
-            <img src="img/rio.png" alt="Kia Rio 2020" class="imagenflotante" width="240" height="160" />
-            <h3>Kia Rio Hatchback 2020 <span class="etiqueta">Hatchback</span></h3>
-            <p>
-                35,000 km, automático, <mark>en promoción</mark>. Perfecto para ciudad,
-                rinde alrededor de 17 km por litro.
-            </p>
-            <p class="precio">$174,900</p>
-            <p class="debajo"></p>
-        </div>
+            <p class="rx">&lt;/aside&gt;</p>
+        </aside><!--
 
-        <!-- Auto 5 -->
-        <div class="auto">
-            <img src="img/tiguan.png" alt="Volkswagen Tiguan 2019" class="imagenflotante" width="240" height="160" />
-            <h3>Volkswagen Tiguan Comfortline 2019 <span class="etiqueta">SUV</span></h3>
-            <p>
-                66,000 km, tercera fila de asientos, cajuela amplia.
-                Llantas nuevas.
-            </p>
-            <p class="precio">$365,000</p>
-            <p class="debajo"></p>
-        </div>
+        --><section>
+            <p class="rx">&lt;section&gt;</p>
+            <h2>Todos los autos</h2>
+            <p>Da clic en <strong>Agregar al carrito</strong> y desde tu carrito nos mandas un WhatsApp para apartarlo.</p>
 
-        <!-- Auto 6: ya se vendio, se ve transparente con opacity -->
-        <div class="auto vendido">
-            <img src="img/jetta.png" alt="Volkswagen Jetta 2017" class="imagenflotante" width="240" height="160" />
-            <h3>Volkswagen Jetta 2017 <span class="etiqueta">Vendido</span></h3>
-            <p>
-                Este ya se fue, pero nos llegan Jettas seguido.
-                Pregunta por el siguiente.
-            </p>
-            <p class="precio">$215,000</p>
-            <p class="debajo"></p>
-        </div>
+            <span class="ancla" id="sedan"></span>
+            <h4 class="grupo">Sedán y hatchback</h4>
 
-        <!-- Este auto todavia no se publica, por eso tiene la clase secreto -->
-        <div class="auto secreto">
-            <h3>Mazda 3 2022</h3>
-            <p>Llega la próxima semana.</p>
-        </div>
+            <article id="versa">
+                <p class="rx">&lt;article&gt;&lt;/article&gt;</p>
+                <img src="img/versa.jpg" alt="Nissan Versa Advance 2020" class="imagenflotante" width="180" height="120" />
+                <h3>Nissan Versa Advance 2020 <span class="etiqueta">Sedán</span></h3>
+                <ul>
+                    <li>58,000 km, automático</li>
+                    <li>Un solo dueño</li>
+                    <li>Cámara de reversa</li>
+                </ul>
+                <p class="precio">$198,500</p>
+                <p><button class="boton" onclick="agregarAlCarrito('Nissan Versa Advance 2020', 198500)">Agregar al carrito</button></p>
+                <p class="debajo"></p>
+            </article>
 
-        <h5>* Los kilometrajes pueden variar un poco por las pruebas de manejo.</h5>
-        <h6>* Precios sujetos a cambio sin previo aviso.</h6>
+            <article id="rio">
+                <p class="rx">&lt;article&gt;&lt;/article&gt;</p>
+                <img src="img/rio.jpg" alt="Kia Rio Hatchback 2020" class="imagenflotante" width="180" height="120" />
+                <h3>Kia Rio Hatchback 2020 <span class="etiqueta">Hatchback</span></h3>
+                <ul>
+                    <li>35,000 km, automático</li>
+                    <li>17 km por litro aprox.</li>
+                    <li><mark>En oferta</mark> hasta el 31 de octubre</li>
+                </ul>
+                <p class="precio"><span class="tachado">$189,900</span> $174,900</p>
+                <p><button class="boton" onclick="agregarAlCarrito('Kia Rio Hatchback 2020', 174900)">Agregar al carrito</button></p>
+                <p class="debajo"></p>
+            </article>
+
+            <span class="ancla" id="suv"></span>
+            <h4 class="grupo">SUV</h4>
+
+            <article id="crv">
+                <p class="rx">&lt;article&gt;&lt;/article&gt;</p>
+                <img src="img/crv.jpg" alt="Honda CR-V Turbo Plus 2018" class="imagenflotante" width="180" height="120" />
+                <h3>Honda CR-V Turbo Plus 2018 <span class="etiqueta">SUV</span></h3>
+                <ul>
+                    <li>72,000 km, motor 1.5 turbo</li>
+                    <li>Quemacocos y asientos de piel</li>
+                    <li>Servicios de agencia</li>
+                </ul>
+                <p class="precio">$349,000</p>
+                <p><button class="boton" onclick="agregarAlCarrito('Honda CR-V Turbo Plus 2018', 349000)">Agregar al carrito</button></p>
+                <p class="debajo"></p>
+            </article>
+
+            <article id="tiguan">
+                <p class="rx">&lt;article&gt;&lt;/article&gt;</p>
+                <img src="img/tiguan.jpg" alt="Volkswagen Tiguan Comfortline 2019" class="imagenflotante" width="180" height="120" />
+                <h3>Volkswagen Tiguan Comfortline 2019 <span class="etiqueta">SUV</span></h3>
+                <ul>
+                    <li>66,000 km, automático</li>
+                    <li>Tercera fila de asientos</li>
+                    <li>Llantas nuevas</li>
+                </ul>
+                <p class="precio">$365,000</p>
+                <p><button class="boton" onclick="agregarAlCarrito('Volkswagen Tiguan Comfortline 2019', 365000)">Agregar al carrito</button></p>
+                <p class="debajo"></p>
+            </article>
+
+            <span class="ancla" id="pickup"></span>
+            <h4 class="grupo">Pickup</h4>
+
+            <article id="hilux">
+                <p class="rx">&lt;article&gt;&lt;/article&gt;</p>
+                <img src="img/hilux.jpg" alt="Toyota Hilux 2021" class="imagenflotante" width="180" height="120" />
+                <h3>Toyota Hilux 2021 <span class="etiqueta">Pickup</span></h3>
+                <ul>
+                    <li>41,000 km, estándar</li>
+                    <li>Caja con protector</li>
+                    <li>Enganche para remolque</li>
+                </ul>
+                <p class="precio">$415,000</p>
+                <p><button class="boton" onclick="agregarAlCarrito('Toyota Hilux 2021', 415000)">Agregar al carrito</button></p>
+                <p class="debajo"></p>
+            </article>
+
+            <h4 class="grupo">Vendidos recientemente</h4>
+
+            <article class="vendido">
+                <p class="rx">&lt;article&gt;&lt;/article&gt;</p>
+                <img src="img/jetta.jpg" alt="Volkswagen Jetta 2017" class="imagenflotante" width="180" height="120" />
+                <h3>Volkswagen Jetta 2017 <span class="etiqueta">Vendido</span></h3>
+                <ul>
+                    <li>Se vendió la semana pasada</li>
+                    <li>Pregunta por el siguiente que llegue</li>
+                </ul>
+                <p class="precio">$215,000</p>
+                <p class="debajo"></p>
+            </article>
+
+            <p class="rx">&lt;/section&gt;</p>
+        </section><!--
+
+        --><aside>
+            <p class="rx">&lt;aside&gt;</p>
+
+            <!-- El menu "Ofertas" trae hasta aqui -->
+            <span class="ancla" id="ofertas"></span>
+            <div class="caja">
+                <h3>Oferta de octubre</h3>
+                <img src="img/rio.jpg" alt="Kia Rio plata" width="180" height="120" />
+                <p>Kia Rio Hatchback 2020</p>
+                <p><span class="tachado">$189,900</span></p>
+                <p class="precio">$174,900</p>
+                <p><button class="boton" onclick="agregarAlCarrito('Kia Rio Hatchback 2020', 174900)">Agregar al carrito</button></p>
+            </div>
+
+            <div class="caja">
+                <h3>Ejemplo de crédito</h3>
+                <p>Nissan Versa 2020 de <strong>$198,500</strong></p>
+                <p>Enganche (20%): <strong>$39,700</strong></p>
+                <p>36 pagos de aprox. <strong>$5,430</strong></p>
+                <p><small>Tasa de referencia de 14% anual. Sujeto a aprobación.</small></p>
+            </div>
+
+            <div class="caja">
+                <h3>Sobre los precios</h3>
+                <p>Están en pesos e incluyen la revisión mecánica. El cambio de placas y la tenencia se pagan aparte.</p>
+            </div>
+
+            <p class="rx">&lt;/aside&gt;</p>
+        </aside>
 
     </div>
 
-    <div id="pie">
-        <p>Autos Morales &copy; 2026 &ndash; Sur 8 #214, Agrícola Oriental, Iztacalco, CDMX</p>
-        <p>
-            Hecho para el primer parcial de Programación Web &ndash;
-            <a href="https://www.upiicsa.ipn.mx" target="_blank" rel="noopener">UPIICSA</a>
-        </p>
-    </div>
+    <!-- Pie de pagina: datos del vendedor, enlaces, contacto y ubicacion -->
+    <footer>
+        <p class="rx">&lt;footer&gt;&lt;/footer&gt;</p>
+        <!-- Cuatro columnas con inline-block. Los comentarios entre ellas
+             quitan el espacio en blanco para que midan exacto -->
+        <div class="columnas">
+            <div class="col-pie col-marca">
+                <img src="img/logo.png" alt="Logo de Autos Morales" width="45" height="45" />
+                <p class="pie-nombre">Autos Morales</p>
+                <p>Seminuevos revisados en Iztacalco desde 2009. Todos nuestros autos pasan por el taller antes de venderse.</p>
+                <p>Vendedor: <strong>Joahan Morales</strong></p>
+            </div><!--
+            --><div class="col-pie col-enlaces">
+                <h3>Navega</h3>
+                <ul class="lista-pie">
+                    <li><a href="autos.html">Todos los autos</a></li>
+                    <li><a href="index.html#ofertas">Ofertas</a></li>
+                    <li><a href="index.html#nosotros">Nosotros</a></li>
+                    <li><a href="contacto.html">Cont&aacute;ctanos</a></li>
+                    <li><a href="carrito.html">Mi carrito</a></li>
+                </ul>
+            </div><!--
+            --><div class="col-pie col-contacto">
+                <h3>Contacto</h3>
+                <p><span class="dato">Teléfono</span><br />55 1234 5678</p>
+                <p><span class="dato">WhatsApp</span><br /><a href="https://wa.me/525512345678" target="_blank">55 1234 5678</a></p>
+                <p><span class="dato">Correo</span><br /><a href="mailto:ventas@autosmorales.mx">ventas@autosmorales.mx</a></p>
+                <p><span class="dato">Horario</span><br />Lun a vie: 9:00 a 19:00<br />Sábado: 9:00 a 15:00</p>
+            </div><!--
+            --><div class="col-pie col-mapa" id="ubicacion">
+                <!-- El menu "Ubicacion" trae hasta aqui -->
+                <h3>Ubicaci&oacute;n</h3>
+                <iframe src="https://maps.google.com/maps?q=UPIICSA%20IPN%2C%20Av.%20T%C3%A9%20950%2C%20Granjas%20M%C3%A9xico%2C%20Iztacalco&amp;z=15&amp;output=embed" width="290" height="150" title="Mapa de la ubicación"></iframe>
+                <p>Av. Té 950, col. Granjas México, Iztacalco, C.P. 08400, CDMX. Frente a la UPIICSA.</p>
+            </div>
+        </div>
+
+    </footer>
+
+    <!-- Boton fijo para prender y apagar los rayos X -->
+    <button id="boton-rx" onclick="cambiarRayosX()">Ver rayos X</button>
+
+    <!-- JavaScript -->
+    <script src="carrito.js"></script>
+    <script src="rayosx.js"></script>
 
 </body>
 </html>

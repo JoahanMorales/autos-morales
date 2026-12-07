@@ -1,106 +1,239 @@
 <!DOCTYPE html>
 <!-- Autor: Joahan Morales -->
-<!-- Primer parcial - Programacion Web -->
-<html lang="es">
+<!-- Segunda entrega - Version 2: pagina con secciones (rayos X) -->
+<html>
 <head>
     <meta charset="utf-8" />
-    <meta name="description" content="Autos Morales: inicio, quiénes somos y promociones del mes." />
+    <meta name="Description" content="Autos Morales, version con secciones" />
     <link rel="stylesheet" href="estilo.css" />
-    <link rel="icon" href="img/logo.png" />
-    <title>Autos Morales | Seminuevos en Iztacalco</title>
+    <link rel="stylesheet" href="secciones.css" />
+    <!-- Estilos de rayos X: solo se ven cuando el boton pone la clase "rayos" -->
+    <link rel="stylesheet" href="rayosx.css" />
+    <title>Autos Morales | Versión con secciones</title>
 </head>
 <body>
 
-    <!-- Encabezado -->
-    <div id="encabezado">
-        <img src="img/logo.png" alt="Logo de Autos Morales" id="logo" width="110" height="110" />
-        <h1>Autos Morales</h1>
-        <p>Seminuevos revisados desde 2009</p>
-    </div>
+    <!-- Cabecera: logotipo, nombre de la empresa y menu (siempre visible) -->
+    <header>
+        <div class="marca">
+            <span class="rx">&lt;header&gt;&lt;/header&gt;</span>
+            <a href="index.html">
+                <img src="img/logo.png" alt="Logo de Autos Morales" id="logo" width="55" height="55" />
+                <h1>Autos Morales</h1>
+            </a>
+            <p class="lema">Seminuevos revisados desde 2009</p>
+        </div>
 
-    <!-- Menu -->
-    <div class="menu">
-        <a href="index.html">Inicio</a>
-        <a href="autos.html">Catálogo</a>
-        <a href="contacto.html">Contacto</a>
+        <nav>
+            <span class="rx">&lt;nav&gt;&lt;/nav&gt;</span>
+            <ul>
+                <li><a href="index.html#mas-vendidos">M&aacute;s vendidos</a></li>
+                <li><a href="index.html#ofertas">Ofertas</a></li>
+                <li><a href="autos.html">Todos los autos</a></li>
+                <li><a href="index.html#nosotros">Nosotros</a></li>
+                <li><a href="contacto.html">Cont&aacute;ctanos</a></li>
+                <li><a href="#ubicacion">Ubicaci&oacute;n</a></li>
+                <li><a href="carrito.html" class="carrito">Carrito (<span id="contador">0</span>)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Portada con foto real del lote -->
+    <div class="portada">
+        <div class="portada-texto">
+            <h2>Autos seminuevos en Iztacalco</h2>
+            <p>Revisados en nuestro taller, con factura original y garantía de 3 meses.</p>
+            <a href="autos.html" class="boton-portada">Ver todos los autos</a>
+        </div>
     </div>
-    <!-- Fin del menu -->
 
     <div class="contenido">
 
-        <h2>¿Quiénes somos?</h2>
-        <p class="intro">
-            Somos un lote de autos familiar en Iztacalco. Empezó mi papá con tres coches en un
-            terreno rentado y hoy tenemos más de <strong>40 unidades</strong> en exhibición.
-            Todos los autos pasan por el taller antes de salir a la venta, así que sabes
-            exactamente qué te estás llevando.
-        </p>
-        <p class="intro">
-            Aquí no hay letras chiquitas: el precio que ves es el precio que pagas
-            <small>(más placas y tenencia, eso sí)</small>.
-        </p>
+        <!-- Tres columnas: aside izquierdo, section y aside derecho.
+             Los comentarios entre ellas quitan el espacio en blanco -->
+        <aside>
+            <p class="rx">&lt;aside&gt;</p>
 
-        <!-- Tabla de figuras -->
-        <figure>
-            <img src="img/versa.png" alt="Nissan Versa rojo" width="270" height="180" />
-            <img src="img/crv.png" alt="Honda CR-V azul" width="270" height="180" />
-            <img src="img/hilux.png" alt="Toyota Hilux blanca" width="270" height="180" />
-            <figcaption>Algunos de los autos que llegaron esta semana</figcaption>
-        </figure>
+            <div class="caja">
+                <h3>Busca por tipo</h3>
+                <ul class="lista-tipos">
+                    <li><a href="autos.html#sedan">Sedán y hatchback <span class="cantidad">2</span></a></li>
+                    <li><a href="autos.html#suv">SUV <span class="cantidad">2</span></a></li>
+                    <li><a href="autos.html#pickup">Pickup <span class="cantidad">1</span></a></li>
+                    <li><a href="autos.html">Ver todos <span class="cantidad">5</span></a></li>
+                </ul>
+            </div>
 
-        <h2>Date una vuelta</h2>
-        <p>Un pequeño recorrido por algunos de los autos que tenemos en el lote.</p>
+            <div class="caja">
+                <h3>Horario</h3>
+                <p>Lunes a viernes<br /><strong>9:00 a 19:00</strong></p>
+                <p>Sábado<br /><strong>9:00 a 15:00</strong></p>
+                <p>Domingo cerrado</p>
+                <p><a href="#ubicacion">¿Cómo llegar?</a></p>
+            </div>
 
-        <!-- Video: controls muestra los botones de play, pausa y volumen -->
-        <div class="video">
-            <video src="video/autos.mp4" poster="video/portada.png" width="640" height="360" controls loop muted>
-                Tu navegador no puede reproducir el video.
-            </video>
-        </div>
+            <div class="caja">
+                <h3>Tu carrito</h3>
+                <p>Llevas <strong><span id="contador-aside">0</span></strong> auto(s) apartados.</p>
+                <p><a href="carrito.html">Ver mi carrito</a></p>
+            </div>
 
-        <h2>¿Por qué comprar con nosotros?</h2>
-        <div class="caja">
-            <ul>
-                <li><b>Revisión mecánica</b> de 120 puntos en cada auto.</li>
-                <li><i>Garantía</i> de 3 meses en motor y transmisión.</li>
-                <li>Aceptamos tu auto <em>a cuenta</em>.</li>
-                <li>Crédito con enganche desde el <mark>20%</mark>.</li>
-                <li>Papeles en regla: factura original y verificación al día.</li>
-            </ul>
-        </div>
+            <p class="rx">&lt;/aside&gt;</p>
+        </aside><!--
 
-        <h2>Así de fácil es comprar</h2>
-        <div class="caja">
-            <ol>
-                <li>Revisa el <a href="autos.html">catálogo</a> y elige el auto que te guste.</li>
-                <li>Agenda tu prueba de manejo por teléfono o correo.</li>
-                <li>Ven al lote con tu INE y comprobante de domicilio.</li>
-                <li>Firma, paga y llévate tu auto el mismo día.</li>
-            </ol>
-        </div>
+        --><section>
+            <p class="rx">&lt;section&gt;</p>
+            <!-- El menu "Mas vendidos" trae hasta aqui -->
+            <span class="ancla" id="mas-vendidos"></span>
+            <h2>Los m&aacute;s vendidos</h2>
 
-        <h3>Promoción de <em>octubre</em></h3>
-        <div class="aviso">
-            <p>
-                Antes <del>$189,900</del> ahora <ins>$174,900</ins> en el Kia Rio 2020.
-                Promoción válida al 31 de octubre.
-            </p>
-            <!-- La imagen es un enlace: al darle clic se abre mas grande -->
-            <a href="img/rio.png"><img src="img/rio.png" alt="Kia Rio amarillo" title="Pulsa para agrandar" width="240" height="160" /></a>
-        </div>
+            <article id="versa">
+                <p class="rx">&lt;article&gt;&lt;/article&gt;</p>
+                <img src="img/versa.jpg" alt="Nissan Versa Advance 2020" class="imagenflotante" width="180" height="120" />
+                <h3>Nissan Versa Advance 2020 <span class="etiqueta">Sedán</span></h3>
+                <ul>
+                    <li>58,000 km, automático</li>
+                    <li>Un solo dueño</li>
+                    <li>Cámara de reversa</li>
+                </ul>
+                <p class="precio">$198,500</p>
+                <p><button class="boton" onclick="agregarAlCarrito('Nissan Versa Advance 2020', 198500)">Agregar al carrito</button></p>
+                <p class="debajo"></p>
+            </article>
 
-        <h4>Tip: la tenencia en CDMX tiene subsidio si tu auto cuesta menos de $250,000.</h4>
+            <article id="crv">
+                <p class="rx">&lt;article&gt;&lt;/article&gt;</p>
+                <img src="img/crv.jpg" alt="Honda CR-V Turbo Plus 2018" class="imagenflotante" width="180" height="120" />
+                <h3>Honda CR-V Turbo Plus 2018 <span class="etiqueta">SUV</span></h3>
+                <ul>
+                    <li>72,000 km, motor 1.5 turbo</li>
+                    <li>Quemacocos y asientos de piel</li>
+                    <li>Servicios de agencia</li>
+                </ul>
+                <p class="precio">$349,000</p>
+                <p><button class="boton" onclick="agregarAlCarrito('Honda CR-V Turbo Plus 2018', 349000)">Agregar al carrito</button></p>
+                <p class="debajo"></p>
+            </article>
+
+            <article id="hilux">
+                <p class="rx">&lt;article&gt;&lt;/article&gt;</p>
+                <img src="img/hilux.jpg" alt="Toyota Hilux 2021" class="imagenflotante" width="180" height="120" />
+                <h3>Toyota Hilux 2021 <span class="etiqueta">Pickup</span></h3>
+                <ul>
+                    <li>41,000 km, estándar</li>
+                    <li>Caja con protector</li>
+                    <li>Enganche para remolque</li>
+                </ul>
+                <p class="precio">$415,000</p>
+                <p><button class="boton" onclick="agregarAlCarrito('Toyota Hilux 2021', 415000)">Agregar al carrito</button></p>
+                <p class="debajo"></p>
+            </article>
+
+            <!-- El menu "Nosotros" trae hasta aqui -->
+            <span class="ancla" id="nosotros"></span>
+            <article>
+                <p class="rx">&lt;article&gt;&lt;/article&gt;</p>
+                <h3>&iquest;Qui&eacute;nes somos?</h3>
+                <p class="intro">
+                    Somos un lote de autos seminuevos en Iztacalco, frente a <strong>UPIICSA</strong>.
+                    El negocio lo empezó mi papá en 2009 con tres autos en un terreno rentado y hoy
+                    tenemos más de <strong>40 unidades</strong> en exhibición.
+                </p>
+                <p class="intro">
+                    Todos los autos pasan por nuestro taller antes de venderse: motor, frenos,
+                    suspensión y parte eléctrica. El precio publicado ya incluye esa revisión.
+                </p>
+                <div class="video">
+                    <video src="video/concesionaria.mp4" poster="video/portada.jpg" width="540" height="304" controls loop muted>
+                        Tu navegador no puede reproducir el video.
+                    </video>
+                </div>
+            </article>
+
+            <p class="rx">&lt;/section&gt;</p>
+        </section><!--
+
+        --><aside>
+            <p class="rx">&lt;aside&gt;</p>
+
+            <!-- El menu "Ofertas" trae hasta aqui -->
+            <span class="ancla" id="ofertas"></span>
+            <div class="caja">
+                <h3>Oferta de octubre</h3>
+                <img src="img/rio.jpg" alt="Kia Rio plata" width="180" height="120" />
+                <p>Kia Rio Hatchback 2020</p>
+                <p><span class="tachado">$189,900</span></p>
+                <p class="precio">$174,900</p>
+                <p><button class="boton" onclick="agregarAlCarrito('Kia Rio Hatchback 2020', 174900)">Agregar al carrito</button></p>
+            </div>
+
+            <div class="caja">
+                <h3>Ejemplo de crédito</h3>
+                <p>Nissan Versa 2020 de <strong>$198,500</strong></p>
+                <p>Enganche (20%): <strong>$39,700</strong></p>
+                <p>36 pagos de aprox. <strong>$5,430</strong></p>
+                <p><small>Tasa de referencia de 14% anual. Sujeto a aprobación.</small></p>
+            </div>
+
+            <div class="caja">
+                <h3>Para comprar trae</h3>
+                <ul>
+                    <li>INE vigente</li>
+                    <li>Comprobante de domicilio de menos de 3 meses</li>
+                    <li>Licencia, si quieres hacer prueba de manejo</li>
+                </ul>
+            </div>
+
+            <p class="rx">&lt;/aside&gt;</p>
+        </aside>
 
     </div>
 
-    <!-- Pie de pagina -->
-    <div id="pie">
-        <p>Autos Morales &copy; 2026 &ndash; Sur 8 #214, Agrícola Oriental, Iztacalco, CDMX</p>
-        <p>
-            Hecho para el primer parcial de Programación Web &ndash;
-            <a href="https://www.upiicsa.ipn.mx" target="_blank" rel="noopener">UPIICSA</a>
-        </p>
-    </div>
+    <!-- Pie de pagina: datos del vendedor, enlaces, contacto y ubicacion -->
+    <footer>
+        <p class="rx">&lt;footer&gt;&lt;/footer&gt;</p>
+        <!-- Cuatro columnas con inline-block. Los comentarios entre ellas
+             quitan el espacio en blanco para que midan exacto -->
+        <div class="columnas">
+            <div class="col-pie col-marca">
+                <img src="img/logo.png" alt="Logo de Autos Morales" width="45" height="45" />
+                <p class="pie-nombre">Autos Morales</p>
+                <p>Seminuevos revisados en Iztacalco desde 2009. Todos nuestros autos pasan por el taller antes de venderse.</p>
+                <p>Vendedor: <strong>Joahan Morales</strong></p>
+            </div><!--
+            --><div class="col-pie col-enlaces">
+                <h3>Navega</h3>
+                <ul class="lista-pie">
+                    <li><a href="autos.html">Todos los autos</a></li>
+                    <li><a href="index.html#ofertas">Ofertas</a></li>
+                    <li><a href="index.html#nosotros">Nosotros</a></li>
+                    <li><a href="contacto.html">Cont&aacute;ctanos</a></li>
+                    <li><a href="carrito.html">Mi carrito</a></li>
+                </ul>
+            </div><!--
+            --><div class="col-pie col-contacto">
+                <h3>Contacto</h3>
+                <p><span class="dato">Teléfono</span><br />55 1234 5678</p>
+                <p><span class="dato">WhatsApp</span><br /><a href="https://wa.me/525512345678" target="_blank">55 1234 5678</a></p>
+                <p><span class="dato">Correo</span><br /><a href="mailto:ventas@autosmorales.mx">ventas@autosmorales.mx</a></p>
+                <p><span class="dato">Horario</span><br />Lun a vie: 9:00 a 19:00<br />Sábado: 9:00 a 15:00</p>
+            </div><!--
+            --><div class="col-pie col-mapa" id="ubicacion">
+                <!-- El menu "Ubicacion" trae hasta aqui -->
+                <h3>Ubicaci&oacute;n</h3>
+                <iframe src="https://maps.google.com/maps?q=UPIICSA%20IPN%2C%20Av.%20T%C3%A9%20950%2C%20Granjas%20M%C3%A9xico%2C%20Iztacalco&amp;z=15&amp;output=embed" width="290" height="150" title="Mapa de la ubicación"></iframe>
+                <p>Av. Té 950, col. Granjas México, Iztacalco, C.P. 08400, CDMX. Frente a la UPIICSA.</p>
+            </div>
+        </div>
+
+    </footer>
+
+    <!-- Boton fijo para prender y apagar los rayos X -->
+    <button id="boton-rx" onclick="cambiarRayosX()">Ver rayos X</button>
+
+    <!-- JavaScript -->
+    <script src="carrito.js"></script>
+    <script src="rayosx.js"></script>
 
 </body>
 </html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<!-- Autor: Joahan Morales -->
+<!-- Segunda entrega - Version 2: pagina con secciones (rayos X) -->
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="Description" content="Carrito de Autos Morales, version con secciones" />
+    <link rel="stylesheet" href="estilo.css" />
+    <link rel="stylesheet" href="secciones.css" />
+    <!-- Estilos de rayos X: solo se ven cuando el boton pone la clase "rayos" -->
+    <link rel="stylesheet" href="rayosx.css" />
+    <title>Carrito | Versión con secciones</title>
+</head>
+<body>
+
+    <!-- Cabecera: logotipo, nombre de la empresa y menu (siempre visible) -->
+    <header>
+        <div class="marca">
+            <span class="rx">&lt;header&gt;&lt;/header&gt;</span>
+            <a href="index.html">
+                <img src="img/logo.png" alt="Logo de Autos Morales" id="logo" width="55" height="55" />
+                <h1>Autos Morales</h1>
+            </a>
+            <p class="lema">Seminuevos revisados desde 2009</p>
+        </div>
+
+        <nav>
+            <span class="rx">&lt;nav&gt;&lt;/nav&gt;</span>
+            <ul>
+                <li><a href="index.html#mas-vendidos">M&aacute;s vendidos</a></li>
+                <li><a href="index.html#ofertas">Ofertas</a></li>
+                <li><a href="autos.html">Todos los autos</a></li>
+                <li><a href="index.html#nosotros">Nosotros</a></li>
+                <li><a href="contacto.html">Cont&aacute;ctanos</a></li>
+                <li><a href="#ubicacion">Ubicaci&oacute;n</a></li>
+                <li><a href="carrito.html" class="carrito actual">Carrito (<span id="contador">0</span>)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Portada con foto real del lote -->
+    <div class="portada">
+        <div class="portada-texto">
+            <h2>Tu carrito</h2>
+            <p>Los autos que te gustaron, listos para apartar</p>
+        </div>
+    </div>
+
+    <div class="contenido">
+
+        <!-- Tres columnas: aside izquierdo, section y aside derecho.
+             Los comentarios entre ellas quitan el espacio en blanco -->
+        <aside>
+            <p class="rx">&lt;aside&gt;</p>
+
+            <div class="caja">
+                <h3>Busca por tipo</h3>
+                <ul class="lista-tipos">
+                    <li><a href="autos.html#sedan">Sedán y hatchback <span class="cantidad">2</span></a></li>
+                    <li><a href="autos.html#suv">SUV <span class="cantidad">2</span></a></li>
+                    <li><a href="autos.html#pickup">Pickup <span class="cantidad">1</span></a></li>
+                    <li><a href="autos.html">Ver todos <span class="cantidad">5</span></a></li>
+                </ul>
+            </div>
+
+            <div class="caja">
+                <h3>Horario</h3>
+                <p>Lunes a viernes<br /><strong>9:00 a 19:00</strong></p>
+                <p>Sábado<br /><strong>9:00 a 15:00</strong></p>
+                <p>Domingo cerrado</p>
+                <p><a href="#ubicacion">¿Cómo llegar?</a></p>
+            </div>
+
+            <p class="rx">&lt;/aside&gt;</p>
+        </aside><!--
+
+        --><section>
+            <p class="rx">&lt;section&gt;</p>
+            <h2>Tu carrito</h2>
+
+            <article>
+                <p class="rx">&lt;article&gt;&lt;/article&gt;</p>
+                <!-- Lista no ordenada: JavaScript (carrito.js) pone aqui un <li> por cada auto -->
+                <ul class="lista-carrito" id="lista-carrito">
+                </ul>
+                <p class="total" id="total">Total: $0</p>
+                <p>
+                    <button class="boton-gris" onclick="vaciarCarrito()">Vaciar carrito</button>
+                    <a href="https://wa.me/525512345678" target="_blank" class="whatsapp" id="apartar">Apartar por WhatsApp</a>
+                </p>
+            </article>
+
+            <p class="rx">&lt;/section&gt;</p>
+        </section><!--
+
+        --><aside>
+            <p class="rx">&lt;aside&gt;</p>
+
+            <div class="caja">
+                <h3>&iquest;C&oacute;mo apartar?</h3>
+                <ol>
+                    <li>Agrega el auto a tu carrito.</li>
+                    <li>Da clic en <strong>Apartar por WhatsApp</strong>.</li>
+                    <li>Te lo guardamos 24 horas, sin costo.</li>
+                </ol>
+            </div>
+
+            <div class="caja">
+                <h3>Ejemplo de crédito</h3>
+                <p>Nissan Versa 2020 de <strong>$198,500</strong></p>
+                <p>Enganche (20%): <strong>$39,700</strong></p>
+                <p>36 pagos de aprox. <strong>$5,430</strong></p>
+                <p><small>Tasa de referencia de 14% anual. Sujeto a aprobación.</small></p>
+            </div>
+
+            <p class="rx">&lt;/aside&gt;</p>
+        </aside>
+
+    </div>
+
+    <!-- Pie de pagina: datos del vendedor, enlaces, contacto y ubicacion -->
+    <footer>
+        <p class="rx">&lt;footer&gt;&lt;/footer&gt;</p>
+        <!-- Cuatro columnas con inline-block. Los comentarios entre ellas
+             quitan el espacio en blanco para que midan exacto -->
+        <div class="columnas">
+            <div class="col-pie col-marca">
+                <img src="img/logo.png" alt="Logo de Autos Morales" width="45" height="45" />
+                <p class="pie-nombre">Autos Morales</p>
+                <p>Seminuevos revisados en Iztacalco desde 2009. Todos nuestros autos pasan por el taller antes de venderse.</p>
+                <p>Vendedor: <strong>Joahan Morales</strong></p>
+            </div><!--
+            --><div class="col-pie col-enlaces">
+                <h3>Navega</h3>
+                <ul class="lista-pie">
+                    <li><a href="autos.html">Todos los autos</a></li>
+                    <li><a href="index.html#ofertas">Ofertas</a></li>
+                    <li><a href="index.html#nosotros">Nosotros</a></li>
+                    <li><a href="contacto.html">Cont&aacute;ctanos</a></li>
+                    <li><a href="carrito.html">Mi carrito</a></li>
+                </ul>
+            </div><!--
+            --><div class="col-pie col-contacto">
+                <h3>Contacto</h3>
+                <p><span class="dato">Teléfono</span><br />55 1234 5678</p>
+                <p><span class="dato">WhatsApp</span><br /><a href="https://wa.me/525512345678" target="_blank">55 1234 5678</a></p>
+                <p><span class="dato">Correo</span><br /><a href="mailto:ventas@autosmorales.mx">ventas@autosmorales.mx</a></p>
+                <p><span class="dato">Horario</span><br />Lun a vie: 9:00 a 19:00<br />Sábado: 9:00 a 15:00</p>
+            </div><!--
+            --><div class="col-pie col-mapa" id="ubicacion">
+                <!-- El menu "Ubicacion" trae hasta aqui -->
+                <h3>Ubicaci&oacute;n</h3>
+                <iframe src="https://maps.google.com/maps?q=UPIICSA%20IPN%2C%20Av.%20T%C3%A9%20950%2C%20Granjas%20M%C3%A9xico%2C%20Iztacalco&amp;z=15&amp;output=embed" width="290" height="150" title="Mapa de la ubicación"></iframe>
+                <p>Av. Té 950, col. Granjas México, Iztacalco, C.P. 08400, CDMX. Frente a la UPIICSA.</p>
+            </div>
+        </div>
+
+    </footer>
+
+    <!-- Boton fijo para prender y apagar los rayos X -->
+    <button id="boton-rx" onclick="cambiarRayosX()">Ver rayos X</button>
+
+    <!-- JavaScript -->
+    <script src="carrito.js"></script>
+    <script src="rayosx.js"></script>
+
+</body>
+</html>

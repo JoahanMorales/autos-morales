@@ -1,92 +1,184 @@
 <!DOCTYPE html>
 <!-- Autor: Joahan Morales -->
-<html lang="es">
+<!-- Segunda entrega - Version 2: pagina con secciones (rayos X) -->
+<html>
 <head>
     <meta charset="utf-8" />
-    <meta name="description" content="Teléfono, correo, horario y ubicación de Autos Morales." />
+    <meta name="Description" content="Contacto de Autos Morales, version con secciones" />
     <link rel="stylesheet" href="estilo.css" />
-    <link rel="icon" href="img/logo.png" />
-
-    <!-- CSS dentro de la cabecera, solo aplica en esta pagina -->
-    <style>
-        .telefono
-        {
-            font-family: Impact, "Arial Black", sans-serif;
-            font-size: 2.2em;
-            color: #28202e;
-            text-align: center;
-            letter-spacing: 2px;
-        }
-    </style>
-
-    <title>Contacto | Autos Morales</title>
+    <link rel="stylesheet" href="secciones.css" />
+    <!-- Estilos de rayos X: solo se ven cuando el boton pone la clase "rayos" -->
+    <link rel="stylesheet" href="rayosx.css" />
+    <title>Contacto | Versión con secciones</title>
 </head>
 <body>
 
-    <div id="encabezado">
-        <img src="img/logo.png" alt="Logo de Autos Morales" id="logo" width="110" height="110" />
-        <h1>Contacto</h1>
-        <p>Ven, pregunta y maneja sin compromiso</p>
-    </div>
+    <!-- Cabecera: logotipo, nombre de la empresa y menu (siempre visible) -->
+    <header>
+        <div class="marca">
+            <span class="rx">&lt;header&gt;&lt;/header&gt;</span>
+            <a href="index.html">
+                <img src="img/logo.png" alt="Logo de Autos Morales" id="logo" width="55" height="55" />
+                <h1>Autos Morales</h1>
+            </a>
+            <p class="lema">Seminuevos revisados desde 2009</p>
+        </div>
 
-    <div class="menu">
-        <a href="index.html">Inicio</a>
-        <a href="autos.html">Catálogo</a>
-        <a href="contacto.html">Contacto</a>
+        <nav>
+            <span class="rx">&lt;nav&gt;&lt;/nav&gt;</span>
+            <ul>
+                <li><a href="index.html#mas-vendidos">M&aacute;s vendidos</a></li>
+                <li><a href="index.html#ofertas">Ofertas</a></li>
+                <li><a href="autos.html">Todos los autos</a></li>
+                <li><a href="index.html#nosotros">Nosotros</a></li>
+                <li><a href="contacto.html" class="actual">Cont&aacute;ctanos</a></li>
+                <li><a href="#ubicacion">Ubicaci&oacute;n</a></li>
+                <li><a href="carrito.html" class="carrito">Carrito (<span id="contador">0</span>)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Portada con foto real del lote -->
+    <div class="portada">
+        <div class="portada-texto">
+            <h2>Cont&aacute;ctanos</h2>
+            <p>Ven, pregunta y maneja sin compromiso</p>
+        </div>
     </div>
 
     <div class="contenido">
 
-        <h2>Llámanos</h2>
-        <p class="telefono">55 1234 5678</p>
-        <p style="text-align: center; color: gray;">También por WhatsApp al mismo número.</p>
+        <!-- Tres columnas: aside izquierdo, section y aside derecho.
+             Los comentarios entre ellas quitan el espacio en blanco -->
+        <aside>
+            <p class="rx">&lt;aside&gt;</p>
 
-        <h2>Escríbenos</h2>
-        <div class="caja">
-            <p>
-                Si quieres una cotización o apartar un auto, mándanos un correo y
-                te contestamos el mismo día:
-            </p>
-            <p><a href="mailto:ventas@autosmorales.mx">Enviar un correo a ventas@autosmorales.mx</a></p>
-            <p>
-                ¿Quieres ver todos los autos sin internet?
-                <a href="catalogo.zip">Descarga el catálogo completo</a>.
-            </p>
-        </div>
+            <div class="caja">
+                <h3>Busca por tipo</h3>
+                <ul class="lista-tipos">
+                    <li><a href="autos.html#sedan">Sedán y hatchback <span class="cantidad">2</span></a></li>
+                    <li><a href="autos.html#suv">SUV <span class="cantidad">2</span></a></li>
+                    <li><a href="autos.html#pickup">Pickup <span class="cantidad">1</span></a></li>
+                    <li><a href="autos.html">Ver todos <span class="cantidad">5</span></a></li>
+                </ul>
+            </div>
 
-        <h2>Horario</h2>
-        <div class="horario">
-            <ul>
-                <li><b>Lunes a viernes:</b> 9:00 a 19:00</li>
-                <li><b>Sábado:</b> 9:00 a 15:00</li>
-                <li><b>Domingo:</b> cerrado</li>
-                <li><b>Días festivos:</b> 10:00 a 14:00</li>
-            </ul>
-        </div>
+            <div class="caja">
+                <h3>Horario</h3>
+                <p>Lunes a viernes<br /><strong>9:00 a 19:00</strong></p>
+                <p>Sábado<br /><strong>9:00 a 15:00</strong></p>
+                <p>Domingo cerrado</p>
+                <p><a href="#ubicacion">¿Cómo llegar?</a></p>
+            </div>
 
-        <h2>¿Dónde estamos?</h2>
-        <p>
-            Estamos en <strong>Sur 8 #214, col. Agrícola Oriental</strong>, a dos cuadras
-            del metro Canal de San Juan. Busca la lona roja con el logo.
-        </p>
-        <p>
-            Si vienes en carro puedes buscarnos en
-            <a href="https://www.google.com/maps" target="_blank" rel="noopener">Google Maps</a>.
-        </p>
+            <div class="caja">
+                <h3>Tu carrito</h3>
+                <p>Llevas <strong><span id="contador-aside">0</span></strong> auto(s) apartados.</p>
+                <p><a href="carrito.html">Ver mi carrito</a></p>
+            </div>
 
-        <div class="aviso">
-            <p>Trae tu INE si quieres hacer prueba de manejo.</p>
-        </div>
+            <p class="rx">&lt;/aside&gt;</p>
+        </aside><!--
+
+        --><section>
+            <p class="rx">&lt;section&gt;</p>
+            <h2>Cont&aacute;ctanos</h2>
+
+            <article>
+                <p class="rx">&lt;article&gt;&lt;/article&gt;</p>
+                <h3>Ll&aacute;manos o m&aacute;ndanos WhatsApp</h3>
+                <p class="precio">55 1234 5678</p>
+                <p>Contestamos de lunes a sábado en horario de oficina.</p>
+                <p><a href="https://wa.me/525512345678" target="_blank" class="whatsapp">Escribir por WhatsApp</a></p>
+            </article>
+
+            <article>
+                <p class="rx">&lt;article&gt;&lt;/article&gt;</p>
+                <h3>Escr&iacute;benos</h3>
+                <p>Si quieres una cotización o saber si recibimos tu auto a cuenta, mándanos un correo y te respondemos el mismo día:</p>
+                <p><a href="mailto:ventas@autosmorales.mx">ventas@autosmorales.mx</a></p>
+                <p>También puedes <a href="catalogo.zip">descargar el catálogo completo</a> (archivo .zip).</p>
+            </article>
+
+            <article>
+                <p class="rx">&lt;article&gt;&lt;/article&gt;</p>
+                <h3>&iquest;D&oacute;nde estamos?</h3>
+                <p>Av. Té 950, col. Granjas México, Iztacalco, C.P. 08400, CDMX. Estamos frente a la UPIICSA; busca la lona roja con nuestro logo.</p>
+                <div class="mapa">
+                    <iframe src="https://maps.google.com/maps?q=UPIICSA%20IPN%2C%20Av.%20T%C3%A9%20950%2C%20Granjas%20M%C3%A9xico%2C%20Iztacalco&amp;z=16&amp;output=embed" width="520" height="260" title="Mapa de la ubicación"></iframe>
+                </div>
+            </article>
+
+            <p class="rx">&lt;/section&gt;</p>
+        </section><!--
+
+        --><aside>
+            <p class="rx">&lt;aside&gt;</p>
+
+            <div class="caja">
+                <h3>Prueba de manejo</h3>
+                <p>Agéndala por teléfono o WhatsApp. Dura unos 20 minutos y la hacemos alrededor de la colonia.</p>
+            </div>
+
+            <div class="caja">
+                <h3>Para comprar trae</h3>
+                <ul>
+                    <li>INE vigente</li>
+                    <li>Comprobante de domicilio de menos de 3 meses</li>
+                    <li>Licencia, si quieres hacer prueba de manejo</li>
+                </ul>
+            </div>
+
+            <p class="rx">&lt;/aside&gt;</p>
+        </aside>
 
     </div>
 
-    <div id="pie">
-        <p>Autos Morales &copy; 2026 &ndash; Sur 8 #214, Agrícola Oriental, Iztacalco, CDMX</p>
-        <p>
-            Hecho para el primer parcial de Programación Web &ndash;
-            <a href="https://www.upiicsa.ipn.mx" target="_blank" rel="noopener">UPIICSA</a>
-        </p>
-    </div>
+    <!-- Pie de pagina: datos del vendedor, enlaces, contacto y ubicacion -->
+    <footer>
+        <p class="rx">&lt;footer&gt;&lt;/footer&gt;</p>
+        <!-- Cuatro columnas con inline-block. Los comentarios entre ellas
+             quitan el espacio en blanco para que midan exacto -->
+        <div class="columnas">
+            <div class="col-pie col-marca">
+                <img src="img/logo.png" alt="Logo de Autos Morales" width="45" height="45" />
+                <p class="pie-nombre">Autos Morales</p>
+                <p>Seminuevos revisados en Iztacalco desde 2009. Todos nuestros autos pasan por el taller antes de venderse.</p>
+                <p>Vendedor: <strong>Joahan Morales</strong></p>
+            </div><!--
+            --><div class="col-pie col-enlaces">
+                <h3>Navega</h3>
+                <ul class="lista-pie">
+                    <li><a href="autos.html">Todos los autos</a></li>
+                    <li><a href="index.html#ofertas">Ofertas</a></li>
+                    <li><a href="index.html#nosotros">Nosotros</a></li>
+                    <li><a href="contacto.html">Cont&aacute;ctanos</a></li>
+                    <li><a href="carrito.html">Mi carrito</a></li>
+                </ul>
+            </div><!--
+            --><div class="col-pie col-contacto">
+                <h3>Contacto</h3>
+                <p><span class="dato">Teléfono</span><br />55 1234 5678</p>
+                <p><span class="dato">WhatsApp</span><br /><a href="https://wa.me/525512345678" target="_blank">55 1234 5678</a></p>
+                <p><span class="dato">Correo</span><br /><a href="mailto:ventas@autosmorales.mx">ventas@autosmorales.mx</a></p>
+                <p><span class="dato">Horario</span><br />Lun a vie: 9:00 a 19:00<br />Sábado: 9:00 a 15:00</p>
+            </div><!--
+            --><div class="col-pie col-mapa" id="ubicacion">
+                <!-- El menu "Ubicacion" trae hasta aqui -->
+                <h3>Ubicaci&oacute;n</h3>
+                <iframe src="https://maps.google.com/maps?q=UPIICSA%20IPN%2C%20Av.%20T%C3%A9%20950%2C%20Granjas%20M%C3%A9xico%2C%20Iztacalco&amp;z=15&amp;output=embed" width="290" height="150" title="Mapa de la ubicación"></iframe>
+                <p>Av. Té 950, col. Granjas México, Iztacalco, C.P. 08400, CDMX. Frente a la UPIICSA.</p>
+            </div>
+        </div>
+
+    </footer>
+
+    <!-- Boton fijo para prender y apagar los rayos X -->
+    <button id="boton-rx" onclick="cambiarRayosX()">Ver rayos X</button>
+
+    <!-- JavaScript -->
+    <script src="carrito.js"></script>
+    <script src="rayosx.js"></script>
 
 </body>
 </html>

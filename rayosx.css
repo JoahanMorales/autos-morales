@@ -1,0 +1,175 @@
+/* Version 2 - "Rayos X"
+   Autor: Joahan Morales
+   Pinta cada etiqueta de HTML5 como en la diapositiva 106:
+   cajas grises con borde azul y el nombre de la etiqueta.
+   Solo se aplica cuando el <body> tiene la clase "rayos"
+   (el boton de abajo a la derecha la pone y la quita). */
+
+.rayos
+{
+    background-color: #e6e6e6;
+    padding-top: 150px;
+}
+
+/* Con las etiquetas la cabecera es un poco mas alta,
+   asi que el ancla se sube un poco mas */
+.rayos .ancla
+{
+    top: -160px;
+}
+
+/* Todas las etiquetas de estructura llevan borde azul */
+.rayos header, .rayos nav, .rayos section, .rayos article, .rayos aside, .rayos footer
+{
+    border: 2px solid #4a90d9;
+}
+
+/* Nombre de la etiqueta: <header>, <nav>, <section>... */
+.rayos .rx
+{
+    display: block;
+    text-align: center;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.95em;
+    font-weight: bold;
+    color: #333333;
+    margin: 4px 0px 8px 0px;
+}
+
+/* <header>: caja blanca */
+.rayos header
+{
+    background-color: white;
+    box-shadow: none;
+}
+
+.rayos header .rx
+{
+    display: inline-block;
+    margin: 0px 15px 0px 0px;
+}
+
+.rayos .marca a
+{
+    color: #333333;
+}
+
+.rayos .marca h1
+{
+    color: #333333;
+}
+
+.rayos .marca .lema
+{
+    color: gray;
+}
+
+.rayos #logo
+{
+    border-color: #4a90d9;
+}
+
+/* <nav>: caja gris */
+.rayos nav
+{
+    background-color: #d3d9df;
+    border-bottom: 2px solid #4a90d9;
+    margin: 0px 15px 8px 15px;
+}
+
+.rayos nav ul
+{
+    display: inline-block;
+}
+
+.rayos nav a
+{
+    color: #333333;
+}
+
+.rayos nav a:visited
+{
+    color: #333333;
+}
+
+.rayos nav .actual
+{
+    background-color: #a9b6c3;
+}
+
+/* Caja que contiene a <section> y <aside> */
+.rayos .contenido
+{
+    background-color: #f4f7fa;
+    border: 2px solid #4a90d9;
+    padding: 15px;
+}
+
+/* <section>: fondo claro. Al ancho se le resta el padding (10 + 10)
+   y el borde (2 + 2) para que siga midiendo 620px en total */
+.rayos section
+{
+    background-color: #f4f7fa;
+    width: 596px;
+    padding: 10px;
+}
+
+/* <article>: cajas grises dentro de la seccion */
+.rayos article
+{
+    background-color: #d3d9df;
+    border-radius: 0px;
+}
+
+/* <aside>: columnas grises a los dos lados.
+   210px - 20px de padding - 4px de borde = 186px */
+.rayos aside
+{
+    background-color: #d3d9df;
+    width: 186px;
+    padding: 10px;
+}
+
+/* <footer>: caja gris */
+.rayos footer
+{
+    background-color: #d3d9df;
+    color: #333333;
+    border-top: 2px solid #4a90d9;
+}
+
+.rayos footer a
+{
+    color: #1f5f99;
+}
+
+.rayos footer a:visited
+{
+    color: #1f5f99;
+}
+
+.rayos footer iframe
+{
+    border: 2px solid #4a90d9;
+}
+
+.rayos footer strong, .rayos .pie-nombre
+{
+    color: #333333;
+}
+
+.rayos footer h3
+{
+    color: #333333;
+    border-bottom-color: #4a90d9;
+}
+
+.rayos .dato
+{
+    color: #555555;
+}
+
+.rayos h2
+{
+    border-left-color: #4a90d9;
+}
